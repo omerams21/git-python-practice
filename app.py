@@ -14,7 +14,7 @@ def greet(name):
     # Get the current date and time
     current_time = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     # Return greeting message including the current time
-    return f"Hello, {name}! Current time is {current_time}."
+    return f"Yippee-Ki-Yay, {name}! Current time is {current_time}."
 
 if __name__ == "__main__":
     user = "World"
